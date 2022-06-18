@@ -49,7 +49,7 @@ export default function Sample() {
   )
 }
 ```
-6. Wire the page you just created by replicating the same file hierarchy from YOUR app pages folder into the pages folder of @devlaunchers/platform_website app nested inside a folder serving as a base-path of your project example: 
+6. Wire the page you just created by replicating the same file hierarchy from YOUR app `pages` folder into the `pages` folder of @devlaunchers/platform_website app nested inside a folder serving as a base-path of your project example: 
 
 <ins>**your app pages folder hierarchy**</ins>
 ```
