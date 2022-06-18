@@ -53,7 +53,7 @@ export default function Sample() {
 
 <ins>**your app pages folder hierarchy**</ins>
 ```
-./apps/YOUR PROJECT NAME/pages
+./apps/[name of app]/pages
 ├── _app.js
 └── sample.js
 ```
