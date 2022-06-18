@@ -18,6 +18,26 @@ Before you start contributing, you're going to need a few things:
 
 ## Standards
 
+### **To create app that connects to [DevLaunchers website](https://devlaunchers.org/):**
+1. Navigate to the apps directory
+```
+cd apps
+```
+
+2. Initiate an empty next.js project using yarn
+```
+yarn create next-app @devlaunchers/[name of app]
+```
+
+3. Add your app as a dependency to devlaunchers website app (with the same exact name you provided in step 2)
+```
+yarn workspace @devlaunchers/platform_website add @devlaunchers/[name of app]
+```
+
+4. Let `@devlaunchers/platform_website` app transpile pages coming from your app by going to `next.config.js` inside apps/platform__website folder (use the same exact name you provided in step 2)
+```
+const withTM = require("next-transpile-modules")(["@devlaunchers/ideas", "@devlaunchers/site-projects", "@devlaunchers/[name of app]"]); // pass the modules you would like to see transpiled
+```
 ### Code Style
 To prevent formatting wars and be consistent, here are the coding style guidelines we have made:
 - Use 2 space indentation (2 space tabs are fine too)
