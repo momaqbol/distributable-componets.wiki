@@ -36,7 +36,7 @@ yarn workspace @devlaunchers/platform_website add @devlaunchers/[name of app]
 
 4. Let `@devlaunchers/platform_website` app transpile pages coming from your app by going to `next.config.js` inside apps/platform__website folder (use the same exact name you provided in step 2)
 ```
-const withTM = require("next-transpile-modules")(["@devlaunchers/ideas", "@devlaunchers/site-projects", "@devlaunchers/[name of app]"]); // pass the modules you would like to see transpiled
+const withTM = require("next-transpile-modules")([...,"@devlaunchers/[name of app]"]); // pass the modules you would like to see transpiled
 ```
 5. Create a page inside your project directory's pages folder i.e `apps/@devlaunchers/[name of app]/pages/sample.js` and defaultly export a react component out from it
 ```
