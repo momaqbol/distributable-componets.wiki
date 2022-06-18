@@ -80,6 +80,7 @@ Note: you can ignore getStaticProps and getStaticPaths if your page doesn't expo
 ```yarn workspace @devlaunchers/platform_website dev```
 then navigate to http://localhost:3000/[Your-preferred-base-path-from-step-6]/sample
 
+9. To create a new page you need to do the steps from 5 to 8 again considering that 1 to 4 are done once you create a new project only.
 ### Code Style
 To prevent formatting wars and be consistent, here are the coding style guidelines we have made:
 - Use 2 space indentation (2 space tabs are fine too)
