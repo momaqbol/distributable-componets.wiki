@@ -16,9 +16,9 @@ Before you start contributing, you're going to need a few things:
         - Receive help as you need it
     - Message `Enjoy2Live#5094`
 
-# Standards
+## Standards
 
-## Code Style
+### Code Style
 To prevent formatting wars and be consistent, here are the coding style guidelines we have made:
 - Use 2 space indentation (2 space tabs are fine too)
 - Remove **all** unused variables, and make sure you do before every commit
@@ -59,7 +59,7 @@ To prevent formatting wars and be consistent, here are the coding style guidelin
 - Use theme variables located at the apps/platform__website/src/styles/theme.js
     [See how to use theme variables here](https://styled-components.com/docs/advanced#theming)
 
-## Commits, Branches, and Pull Requests
+### Commits, Branches, and Pull Requests
 - Before starting anything, make sure you:
     - ```bash
       git checkout master
