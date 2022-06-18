@@ -77,7 +77,9 @@ export { getStaticPaths } from "@devlaunchers/[name of app]/pages/sample"
 Note: you can ignore getStaticProps and getStaticPaths if your page doesn't export them.
 
 8. Now the platform website has access to your page and you can view it in dev server running the following command
-```yarn workspace @devlaunchers/platform_website dev```
+  ```
+     yarn workspace @devlaunchers/platform_website dev
+  ```
 then navigate to http://localhost:3000/[Your-preferred-base-path-from-step-6]/sample
 
 9. To create a new page you need to do the steps from 5 to 8 again considering that 1 to 4 are done once you create a new project only.
