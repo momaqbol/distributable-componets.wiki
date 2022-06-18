@@ -29,6 +29,7 @@ cd apps
 yarn create next-app [name of app]
 ```
 then navigate to its `package.json` file and change the attribute `name` from ``"name": "[name of app]"`` to ``"name":"@devlaunchers/[name of app]"``
+
 3. Add your app as a dependency to devlaunchers website app (with the same exact name you provided in step 2)
 ```
 yarn workspace @devlaunchers/platform_website add @devlaunchers/[name of app]
