@@ -7,6 +7,8 @@ Whenever you contribute new content to the project, please create documentation 
 For new members, take a look at Start Here 🎯.
 
 Start with our [General Contribution Guide](https://github.com/dev-launchers/monorepo/wiki).
+
 For developers, please read our [Code Contribution Guide](https://github.com/dev-launchers/monorepo/wiki/Code-Contribution) as well.
+
 If there are any questions, please let us know so we help you and improve our guide!
 If you see any errors, please [create an issue](https://github.com/dev-launchers/monorepo/issues) and let us know!
