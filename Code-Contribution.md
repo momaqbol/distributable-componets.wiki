@@ -71,8 +71,8 @@ export default function Sample() {
 7. Inside your new empty ``./apps/platform__website/src/pages/[Your preferred base path]/sample.js`` file add the three following lines (use the same exact name you provided in step 2)
 ```
 export { default } from "@devlaunchers/[name of app]/pages/sample"
-export { getStaticProps } from "@devlaunchers/[name of app]/pages/sample"
-export { getStaticPaths } from "@devlaunchers/[name of app]/pages/sample"
+export { getStaticProps } from "@devlaunchers/[name of app]/pages/sample" // optional if you export getStaticProps from your page
+export { getStaticPaths } from "@devlaunchers/[name of app]/pages/sample" // optional if you export getStaticPaths from your page
 ```
 Note: you can ignore getStaticProps and getStaticPaths if your page doesn't export them.
 
