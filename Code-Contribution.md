@@ -38,6 +38,48 @@ yarn workspace @devlaunchers/platform_website add @devlaunchers/[name of app]
 ```
 const withTM = require("next-transpile-modules")(["@devlaunchers/ideas", "@devlaunchers/site-projects", "@devlaunchers/[name of app]"]); // pass the modules you would like to see transpiled
 ```
+5. Create a page inside your project directory's pages folder i.e `apps/@devlaunchers/[name of app]/pages/sample.js` and defaultly export a react component out from it
+```
+export default function Sample() {
+  return (
+    <div>
+      Sample Page
+    </div>
+  )
+}
+```
+6. Wire the page you just created by replicating the same file hierarchy from YOUR app pages folder into the pages folder of @devlaunchers/platform_website app nested inside a folder serving as a base-path of your project example: 
+
+<ins>**your app pages folder hierarchy**</ins>
+```
+./apps/YOUR PROJECT NAME/pages
+├── _app.js
+└── sample.js
+```
+
+<ins>**@devlaunchers/platform_website app pages folder hierarchy**</ins>
+```
+./apps/platform__website/src/pages
+...
+├── page-from-platform.js
+└── [Your preferred base-path]
+│    └── sample.js
+├── page-from-platform.js
+...
+```
+
+7. Inside your new empty ``./apps/platform__website/src/pages/[Your preferred base path]/sample.js`` file add the three following lines (use the same exact name you provided in step 2)
+```
+export { default } from "@devlaunchers/[name of app]/pages/sample"
+export { getStaticProps } from "@devlaunchers/[name of app]/pages/sample"
+export { getStaticPaths } from "@devlaunchers/[name of app]/pages/sample"
+```
+Note: you can ignore getStaticProps and getStaticPaths if your page doesn't export them.
+
+8. Now the platform website has access to your page and you can view it in dev server running the following command
+```yarn workspace @devlaunchers/platform_website dev```
+then navigate to http://localhost:3000/[Your-preferred-base-path-from-step-6]/sample
+
 ### Code Style
 To prevent formatting wars and be consistent, here are the coding style guidelines we have made:
 - Use 2 space indentation (2 space tabs are fine too)
